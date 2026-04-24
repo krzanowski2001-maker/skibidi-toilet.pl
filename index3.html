@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Dachy BPD – Pokrycia dachowe, rynny, okna dachowe i akcesoria</title>
+<meta name="description" content="Dachy BPD – kompleksowe materiały i systemy dachowe. Blachodachówka, dachówka, rynny, okna dachowe, akcesoria. Doradztwo i transport.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #fafafa;
+    --surface: #ffffff;
+    --surface-2: #f3f4f6;
+    --text: #1a1d23;
+    --text-soft: #4a5160;
+    --muted: #6b7280;
+    --accent: #c8102e;
+    --accent-dark: #8f0a20;
+    --accent-soft: #fdecef;
+    --border: #e5e7eb;
+    --border-strong: #d1d5db;
+    --max: 1180px;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: 'Inter', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 { font-family: 'Oswald', sans-serif; letter-spacing: 0.5px; text-transform: uppercase; margin: 0; line-height: 1.2; color: var(--text); }
+  p { margin: 0 0 12px; }
+  a { color: inherit; }
+
+  .container { max-width: var(--max); margin: auto; padding: 0 24px; }
+
+  /* NAVBAR */
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 16px 24px; max-width: var(--max); margin: auto;
+  }
+  .logo { font-family: 'Oswald', sans-serif; font-size: 22px; font-weight: 700; letter-spacing: 1.5px; color: var(--text); }
+  .logo span { color: var(--accent); }
+  .nav-links { display: flex; gap: 28px; }
+  .nav-links a { color: var(--text-soft); text-decoration: none; font-size: 14px; font-weight: 500; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--accent); }
+  @media (max-width: 720px) { .nav-links { display: none; } }
+
+  /* HERO */
+  .hero {
+    position: relative;
+    min-height: 88vh;
+    display: flex; align-items: center; justify-content: center;
+    text-align: center;
+    padding: 100px 24px 120px;
+    background:
+      linear-gradient(135deg, rgba(20,24,32,0.82) 0%, rgba(20,24,32,0.65) 100%),
+      url('https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=1920&q=80') center/cover;
+    overflow: hidden;
+    color: white;
+  }
+  .hero::after {
+    content: ''; position: absolute; inset: 0;
+    background: linear-gradient(180deg, transparent 65%, var(--bg) 100%);
+    pointer-events: none;
+  }
+  .hero h1 { color: white; }
+  .hero-content { position: relative; z-index: 2; max-width: 880px; }
+
+  .badge {
+    display: inline-block;
+    background: rgba(200,16,46,0.2);
+    color: #ffd1d8;
+    border: 1px solid var(--accent);
+    padding: 6px 16px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+  }
+
+  .hero h1 {
+    font-size: clamp(36px, 6vw, 64px);
+    margin-bottom: 24px;
+  }
+  .hero h1 span { color: var(--accent); }
+  .hero-lead {
+    font-size: clamp(16px, 1.6vw, 19px);
+    color: rgba(255,255,255,0.88);
+    max-width: 620px;
+    margin: 0 auto 36px;
+  }
+
+  .cta-group { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 15px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 15px;
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s, border-color 0.2s;
+    border: none; cursor: pointer;
+    font-family: inherit;
+  }
+  .btn-primary {
+    background: var(--accent); color: white;
+    box-shadow: 0 10px 28px rgba(200,16,46,0.35);
+  }
+  .btn-primary:hover { background: var(--accent-dark); transform: translateY(-2px); }
+  .btn-outline {
+    background: transparent; color: white;
+    border: 2px solid rgba(255,255,255,0.35);
+  }
+  .btn-outline:hover { border-color: white; background: rgba(255,255,255,0.1); }
+
+  /* SECTIONS */
+  section.block { padding: 110px 0; }
+  .section-head { text-align: center; max-width: 720px; margin: 0 auto 64px; }
+  .section-eyebrow {
+    color: var(--accent);
+    font-size: 13px; font-weight: 600;
+    text-transform: uppercase; letter-spacing: 2px;
+    margin-bottom: 12px;
+  }
+  .section-head h2 { font-size: clamp(30px, 4vw, 44px); margin-bottom: 16px; }
+  .section-head p { color: var(--text-soft); font-size: 17px; }
+
+  /* OFERTA */
+  .offer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+  }
+  .offer-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 32px;
+    transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  .offer-card:hover { transform: translateY(-6px); border-color: var(--accent); box-shadow: 0 16px 40px rgba(0,0,0,0.08); }
+  .offer-icon {
+    width: 56px; height: 56px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px; margin-bottom: 20px;
+  }
+  .offer-card h3 { font-size: 20px; margin-bottom: 10px; }
+  .offer-card p { color: var(--text-soft); font-size: 14.5px; margin: 0; }
+
+  /* O NAS */
+  .about-section { background: var(--surface); }
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+  @media (max-width: 860px) { .about-grid { grid-template-columns: 1fr; } }
+  .about-text h2 { font-size: clamp(28px, 4vw, 40px); margin-bottom: 20px; }
+  .about-text .section-eyebrow { margin-bottom: 12px; }
+  .about-text p { color: var(--text-soft); font-size: 16px; margin-bottom: 16px; }
+  .about-features { list-style: none; padding: 0; margin: 24px 0 0; }
+  .about-features li {
+    display: flex; align-items: center; gap: 12px;
+    padding: 10px 0;
+    color: var(--text);
+    font-weight: 500;
+  }
+  .about-features li::before {
+    content: '✓';
+    width: 28px; height: 28px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .about-image {
+    background: linear-gradient(135deg, var(--surface-2), #e9ebef);
+    border-radius: 16px;
+    min-height: 380px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 120px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+  }
+
+  /* CTA BANNER */
+  .cta-banner {
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+    border-radius: 18px;
+    padding: 60px 40px;
+    text-align: center;
+    margin: 0 24px;
+    box-shadow: 0 20px 60px rgba(200,16,46,0.25);
+  }
+  .cta-banner h2 { font-size: clamp(26px, 3.5vw, 38px); color: white; margin-bottom: 14px; }
+  .cta-banner p { color: rgba(255,255,255,0.95); font-size: 17px; margin-bottom: 28px; }
+  .cta-banner .btn {
+    background: white; color: var(--accent);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  }
+  .cta-banner .btn:hover { background: #f5f5f5; }
+
+  /* KONTAKT */
+  .contact-section { background: var(--surface-2); }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+  }
+  .contact-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 32px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    transition: transform 0.3s, border-color 0.3s;
+  }
+  .contact-card:hover { transform: translateY(-4px); border-color: var(--accent); }
+  .contact-icon {
+    width: 56px; height: 56px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 24px;
+    margin: 0 auto 16px;
+  }
+  .contact-card strong { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px; color: var(--muted); }
+  .contact-card span { color: var(--text); font-size: 16px; font-weight: 500; }
+
+  /* FOOTER */
+  footer {
+    background: var(--text);
+    color: rgba(255,255,255,0.7);
+    padding: 50px 24px 30px;
+  }
+  .footer-grid {
+    max-width: var(--max); margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+  @media (max-width: 720px) { .footer-grid { grid-template-columns: 1fr; } }
+  .footer-grid h4 { font-size: 14px; color: white; margin-bottom: 16px; letter-spacing: 1.5px; }
+  .footer-grid p, .footer-grid a { font-size: 14px; color: rgba(255,255,255,0.65); text-decoration: none; display: block; margin-bottom: 8px; }
+  .footer-grid a:hover { color: var(--accent); }
+  .footer-bottom {
+    text-align: center; font-size: 13px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .footer-bottom strong { color: var(--accent); }
+  footer .logo { color: white; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="logo">DACHY <span>BPD</span></div>
+    <div class="nav-links">
+      <a href="#oferta">Oferta</a>
+      <a href="#o-nas">O nas</a>
+      <a href="#kontakt">Kontakt</a>
+    </div>
+    <a href="#kontakt" class="btn btn-primary" style="padding: 10px 18px; font-size: 14px;">Zapytaj o ofertę</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <span class="badge">★ Pokrycia • Rynny • Okna • Akcesoria</span>
+    <h1>Solidne dachy <span>na lata</span></h1>
+    <p class="hero-lead">Kompleksowe materiały i systemy dachowe dla Twojego domu. Wysoka jakość, fachowe doradztwo i transport bezpośrednio na budowę.</p>
+    <div class="cta-group">
+      <a href="#oferta" class="btn btn-primary">Zobacz ofertę</a>
+      <a href="#kontakt" class="btn btn-outline">Skontaktuj się</a>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="block" id="oferta">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-eyebrow">Co oferujemy</div>
+      <h2>Nasza oferta</h2>
+      <p>Wszystko, czego potrzebujesz do budowy lub remontu dachu – w jednym miejscu.</p>
+    </div>
+    <div class="offer">
+      <div class="offer-card">
+        <div class="offer-icon">🏠</div>
+        <h3>Pokrycia dachowe</h3>
+        <p>Blachodachówka, dachówka ceramiczna i betonowa – szeroki wybór wzorów i kolorów.</p>
+      </div>
+      <div class="offer-card">
+        <div class="offer-icon">💧</div>
+        <h3>Systemy rynnowe</h3>
+        <p>Nowoczesne i trwałe systemy odprowadzania wody deszczowej z dachu.</p>
+      </div>
+      <div class="offer-card">
+        <div class="offer-icon">🪟</div>
+        <h3>Okna dachowe</h3>
+        <p>Energooszczędne i funkcjonalne rozwiązania, które wpuszczą światło na poddasze.</p>
+      </div>
+      <div class="offer-card">
+        <div class="offer-icon">🧰</div>
+        <h3>Akcesoria dachowe</h3>
+        <p>Membrany, wkręty, obróbki blacharskie i wszelkie dodatki – komplet na budowę.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- O NAS -->
+<section class="block about-section" id="o-nas">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text">
+        <div class="section-eyebrow">O nas</div>
+        <h2>Twój partner w inwestycjach dachowych</h2>
+        <p>Jesteśmy firmą specjalizującą się w kompleksowej obsłudze inwestycji dachowych. Od lat pomagamy klientom indywidualnym i firmom budowlanym w doborze i dostarczeniu najlepszych materiałów.</p>
+        <p>Oferujemy wysokiej jakości materiały, profesjonalne doradztwo oraz sprawny transport bezpośrednio na plac budowy.</p>
+        <ul class="about-features">
+          <li>Sprawdzeni producenci i znane marki</li>
+          <li>Indywidualne doradztwo techniczne</li>
+          <li>Konkurencyjne ceny i rabaty hurtowe</li>
+          <li>Szybki transport na terenie całego kraju</li>
+        </ul>
+      </div>
+      <div class="about-image">🏘️</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section style="padding: 40px 0;">
+  <div class="cta-banner">
+    <h2>Planujesz nowy dach lub remont?</h2>
+    <p>Skontaktuj się z nami – pomożemy dobrać najlepsze rozwiązanie i przygotujemy ofertę.</p>
+    <a href="#kontakt" class="btn">Zapytaj o wycenę</a>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section class="block contact-section" id="kontakt">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-eyebrow">Kontakt</div>
+      <h2>Skontaktuj się z nami</h2>
+      <p>Chętnie odpowiemy na każde pytanie i przygotujemy dla Ciebie indywidualną wycenę.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-icon">✉️</div>
+        <strong>Email</strong>
+        <span>kontakt@dachy-bpd.pl</span>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">📞</div>
+        <strong>Telefon</strong>
+        <span>+48 XXX XXX XXX</span>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">📍</div>
+        <strong>Adres</strong>
+        <span>Polska</span>
+      </div>
+    </div>
+    <div style="text-align: center;">
+      <a href="mailto:kontakt@dachy-bpd.pl" class="btn btn-primary">✉️ Napisz do nas</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="logo" style="margin-bottom: 14px;">DACHY <span>BPD</span></div>
+      <p>Kompleksowa obsługa inwestycji dachowych. Materiały, doradztwo i transport – wszystko w jednym miejscu.</p>
+    </div>
+    <div>
+      <h4>NAWIGACJA</h4>
+      <a href="#oferta">Oferta</a>
+      <a href="#o-nas">O nas</a>
+      <a href="#kontakt">Kontakt</a>
+    </div>
+    <div>
+      <h4>KONTAKT</h4>
+      <a href="mailto:kontakt@dachy-bpd.pl">kontakt@dachy-bpd.pl</a>
+      <p>+48 XXX XXX XXX</p>
+      <p>Polska</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 <strong>DACHY BPD</strong> – Wszelkie prawa zastrzeżone
+  </div>
+</footer>
+
+</body>
+</html>
